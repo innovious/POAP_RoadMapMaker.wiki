@@ -13,3 +13,5 @@ The dates are entered as a string which needs to then be converted to date using
  
   var startDate = new Date (powerAutomateStartDate);
   var endDate = new Date (powerAutomateEndDate);
+<br>
+![image](https://user-images.githubusercontent.com/30213320/179343488-c3e4914c-6130-4b2a-87a3-493977a6ebae.png)
